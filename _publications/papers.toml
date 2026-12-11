@@ -35,12 +35,6 @@ lastmod = "2026-12-04"
 # ---------------------------------------------------------------------------
 # Paper A
 # ---------------------------------------------------------------------------
-# NOTE: the publisher's PDF could not be downloaded when this entry was written (Wiley
-# blocks automated downloads). The title, authors, dates and abstract come from Crossref.
-# The summary, key points, keywords, figure and figure caption come from the accepted
-# manuscript (v14, September 2026). Check them against the published article, then drop
-# the published PDF into publications/research-to-operations-noaa-water-prediction/
-# under the name given in `pdf` below and rebuild.
 [[paper]]
 slug = "research-to-operations-noaa-water-prediction"
 title = "Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics"
@@ -58,9 +52,10 @@ doi = "10.1111/1752-1688.70161"
 license_name = "CC BY-NC-ND 4.0"
 license_url = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 license_note = "You may share the unmodified article for non-commercial purposes, with attribution."
+copyright = "© 2026 The Author(s). Journal of the American Water Resources Association published by Wiley Periodicals LLC on behalf of American Water Resources Association."
 pdf = "ames-2026-research-to-operations-noaa-water-prediction.pdf"
 bibkey = "ames2026bridging"
-keywords = ["hydroinformatics", "National Water Model", "CIROH", "cyberinfrastructure", "machine learning"]
+keywords = ["CIROH", "cyberinfrastructure", "hydroinformatics", "machine learning", "National Water Model"]
 related = ["hydrologic-models-as-streamflow-proxies", "mapping-water-gis-in-hydrology", "remote-sensing-of-water"]
 
 description = "A review of how CIROH hydroinformatics tools close four research-to-operations gaps in NOAA's National Water Model: access, trust, reproducibility, expertise."
@@ -100,9 +95,9 @@ key_points = [
 abstract = '''The U.S. National Water Model (NWM) produces streamflow forecasts for 2.7 million river reaches, generating roughly five terabytes of output daily. However, ongoing research-to-operations gaps prevent this forecasting capability from being fully usable—meaning researchers, water managers, and communities cannot easily access, understand, trust, and act on the model outputs. This paper examines advances in hydroinformatics coordinated through the Cooperative Institute for Research to Operations in Hydrology (CIROH) to systematically address these gaps. We organize the discussion around: (1) the Access Gap, where data formats and architectures optimized for model developers hinder end-user access; (2) the Trust Gap, where users lack the evaluation and correction tools needed to confidently apply model outputs; (3) the Reproducibility Gap, where complex software environments make sharing and verification difficult; and (4) the Expertise Gap, where data analysis codes and decision support tools require substantial expertise to develop and use. We highlight, review, and discuss recent advancements in specific tools, platforms, and methods to close these gaps. We also explore how artificial intelligence (AI), from physics-informed machine learning to large language model (LLM)-based multi-agent systems, is transforming hydroinformatics and reshaping research-to-operations in hydrology.'''
 
 [paper.figure]
-file = "figure-1.png"
+file = "figure-1.jpg"
 number = 1
-caption = "Bridging hydrologic research and operational water management. Four persistent gaps, Access, Trust, Reproducibility, and Expertise, hinder the translation of model predictions into actionable intelligence. While these gaps present challenges, they are not impassable. This paper reviews how the CIROH community is systematically shrinking each gap, making the bridge even more readily traversable."
+caption = "Bridging hydrologic research and operational water management. Four persistent gaps, Access, Trust, Reproducibility, and Expertise, hinder the translation of model predictions into actionable intelligence. Although these gaps present challenges, they are not impassable. This paper reviews how the CIROH community is systematically shrinking each gap, making the bridge even more readily traversable."
 alt = "Line drawing of a bridge over a river. A building labeled Hydrologic Research stands on the left bank and one labeled Operational Water Management on the right. The bridge deck is broken at four points labeled Access Gap, Trust Gap, Reproducibility Gap and Expertise Gap. An arrow below reads: Hydroinformatics bridging needed."
 credit = "Figure 1 from Ames et al. (2026), CC BY-NC-ND 4.0. Reproduced unmodified."
 
