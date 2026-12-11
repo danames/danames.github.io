@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="ORCID iD">
+  <circle cx="50" cy="50" r="50" fill="#a6ce39"/>
+  <circle cx="31" cy="27" r="5" fill="#fff"/>
+  <rect x="27" y="37" width="8" height="38" fill="#fff"/>
+  <path d="M44 37h15c14 0 21 9 21 19s-7 19-21 19H44zm8 7v24h7c9 0 13-6 13-12s-4-12-13-12z" fill="#fff"/>
+</svg>

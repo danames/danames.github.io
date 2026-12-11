@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research-to-Operations Gaps in NOAA Water Prediction | Dan Ames</title>
+<meta name="description" content="A review of how CIROH hydroinformatics tools close four research-to-operations gaps in NOAA&#x27;s National Water Model: access, trust, reproducibility, expertise.">
+<meta name="author" content="Daniel P. Ames">
+<link rel="canonical" href="https://danames.com/publications/research-to-operations-noaa-water-prediction/">
+<link rel="icon" href="/favicon.ico">
+<!-- Google Scholar (Highwire Press) tags -->
+<meta name="citation_title" content="Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics">
+<meta name="citation_author" content="Ames, Daniel P.">
+<meta name="citation_author" content="Cohen, Sagy">
+<meta name="citation_author" content="Clemins, Patrick J.">
+<meta name="citation_author" content="Demir, Ibrahim">
+<meta name="citation_author" content="Halgren, James">
+<meta name="citation_author" content="Horsburgh, Jeffery S.">
+<meta name="citation_author" content="Nelson, E. James">
+<meta name="citation_author" content="Patel, Arpita">
+<meta name="citation_author" content="Read, Jordan S.">
+<meta name="citation_author" content="Swain, Nathan">
+<meta name="citation_author" content="Tarboton, David G.">
+<meta name="citation_publication_date" content="2026/11/13">
+<meta name="citation_journal_title" content="JAWRA Journal of the American Water Resources Association">
+<meta name="citation_issn" content="1093-474X">
+<meta name="citation_issn" content="1752-1688">
+<meta name="citation_volume" content="62">
+<meta name="citation_issue" content="6">
+<meta name="citation_firstpage" content="e70161">
+<meta name="citation_doi" content="10.1111/1752-1688.70161">
+<meta name="citation_abstract_html_url" content="https://danames.com/publications/research-to-operations-noaa-water-prediction/">
+<!-- Social preview -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dan Ames">
+<meta property="og:title" content="Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics">
+<meta property="og:description" content="A review of how CIROH hydroinformatics tools close four research-to-operations gaps in NOAA&#x27;s National Water Model: access, trust, reproducibility, expertise.">
+<meta property="og:url" content="https://danames.com/publications/research-to-operations-noaa-water-prediction/">
+<meta property="og:image" content="https://danames.com/publications/research-to-operations-noaa-water-prediction/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Line drawing of a bridge over a river. A building labeled Hydrologic Research stands on the left bank and one labeled Operational Water Management on the right. The bridge deck is broken at four points labeled Access Gap, Trust Gap, Reproducibility Gap and Expertise Gap. An arrow below reads: Hydroinformatics bridging needed.">
+<meta property="article:published_time" content="2026-11-13">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics">
+<meta name="twitter:description" content="A review of how CIROH hydroinformatics tools close four research-to-operations gaps in NOAA&#x27;s National Water Model: access, trust, reproducibility, expertise.">
+<meta name="twitter:image" content="https://danames.com/publications/research-to-operations-noaa-water-prediction/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://danames.com/publications/research-to-operations-noaa-water-prediction/#article",
+  "headline": "Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics",
+  "name": "Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Daniel P. Ames",
+      "givenName": "Daniel P.",
+      "familyName": "Ames",
+      "url": "https://danames.com/",
+      "sameAs": [
+        "https://orcid.org/0000-0003-2606-2579",
+        "https://danames.com/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Sagy Cohen",
+      "givenName": "Sagy",
+      "familyName": "Cohen",
+      "sameAs": [
+        "https://orcid.org/0000-0002-3354-2864"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Patrick J. Clemins",
+      "givenName": "Patrick J.",
+      "familyName": "Clemins",
+      "sameAs": [
+        "https://orcid.org/0000-0002-7930-3025"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Ibrahim Demir",
+      "givenName": "Ibrahim",
+      "familyName": "Demir",
+      "sameAs": [
+        "https://orcid.org/0000-0002-0461-1242"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "James Halgren",
+      "givenName": "James",
+      "familyName": "Halgren",
+      "sameAs": [
+        "https://orcid.org/0009-0005-1884-1638"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Jeffery S. Horsburgh",
+      "givenName": "Jeffery S.",
+      "familyName": "Horsburgh",
+      "sameAs": [
+        "https://orcid.org/0000-0002-0768-3196"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "E. James Nelson",
+      "givenName": "E. James",
+      "familyName": "Nelson",
+      "sameAs": [
+        "https://orcid.org/0000-0003-2828-6357"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Arpita Patel",
+      "givenName": "Arpita",
+      "familyName": "Patel",
+      "sameAs": [
+        "https://orcid.org/0000-0003-1483-1078"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Jordan S. Read",
+      "givenName": "Jordan S.",
+      "familyName": "Read"
+    },
+    {
+      "@type": "Person",
+      "name": "Nathan Swain",
+      "givenName": "Nathan",
+      "familyName": "Swain",
+      "sameAs": [
+        "https://orcid.org/0000-0002-4741-3828"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "David G. Tarboton",
+      "givenName": "David G.",
+      "familyName": "Tarboton",
+      "sameAs": [
+        "https://orcid.org/0000-0002-1998-3479"
+      ]
+    }
+  ],
+  "datePublished": "2026-11-13",
+  "isPartOf": {
+    "@type": "PublicationIssue",
+    "issueNumber": "6",
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "volumeNumber": "62",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of the American Water Resources Association",
+        "publisher": "Wiley",
+        "issn": [
+          "1093-474X",
+          "1752-1688"
+        ]
+      }
+    }
+  },
+  "pagination": "e70161",
+  "identifier": "https://doi.org/10.1111/1752-1688.70161",
+  "sameAs": "https://doi.org/10.1111/1752-1688.70161",
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "abstract": "The U.S. National Water Model (NWM) produces streamflow forecasts for 2.7 million river reaches, generating roughly five terabytes of output daily. However, ongoing research-to-operations gaps prevent this forecasting capability from being fully usable—meaning researchers, water managers, and communities cannot easily access, understand, trust, and act on the model outputs. This paper examines advances in hydroinformatics coordinated through the Cooperative Institute for Research to Operations in Hydrology (CIROH) to systematically address these gaps. We organize the discussion around: (1) the Access Gap, where data formats and architectures optimized for model developers hinder end-user access; (2) the Trust Gap, where users lack the evaluation and correction tools needed to confidently apply model outputs; (3) the Reproducibility Gap, where complex software environments make sharing and verification difficult; and (4) the Expertise Gap, where data analysis codes and decision support tools require substantial expertise to develop and use. We highlight, review, and discuss recent advancements in specific tools, platforms, and methods to close these gaps. We also explore how artificial intelligence (AI), from physics-informed machine learning to large language model (LLM)-based multi-agent systems, is transforming hydroinformatics and reshaping research-to-operations in hydrology.",
+  "keywords": [
+    "hydroinformatics",
+    "National Water Model",
+    "CIROH",
+    "cyberinfrastructure",
+    "machine learning"
+  ],
+  "url": "https://danames.com/publications/research-to-operations-noaa-water-prediction/",
+  "mainEntityOfPage": "https://danames.com/publications/research-to-operations-noaa-water-prediction/",
+  "image": "https://danames.com/publications/research-to-operations-noaa-water-prediction/og-image.png"
+}
+</script>
+<link rel="stylesheet" href="/publications/style.css">
+</head>
+<body>
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Dan Ames</a> &rsaquo; <a href="/publications/">Publications</a></nav>
+  <main>
+  <article>
+    <header class="card">
+      <h1 class="citation_title">Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics</h1>
+      <p class="authors citation_author"><a href="/">Daniel P. Ames</a>, Sagy Cohen, Patrick J. Clemins, Ibrahim Demir, James Halgren, Jeffery S. Horsburgh, E. James Nelson, Arpita Patel, Jordan S. Read, Nathan Swain, David G. Tarboton</p>
+      <p class="journal"><i>Journal of the American Water Resources Association</i>, vol. 62, iss. 6, art. e70161, 2026</p>
+      <p class="published">Published 13 November 2026 &middot; <a href="https://doi.org/10.1111/1752-1688.70161">https://doi.org/10.1111/1752-1688.70161</a></p>
+      <div class="buttons">
+        <a class="btn primary" href="https://doi.org/10.1111/1752-1688.70161">Publisher version (DOI)</a>
+        <a class="btn" href="#cite">Cite</a>
+      </div>
+    </header>
+
+    <section class="card" id="abstract">
+      <h2>Abstract</h2>
+      <p>The U.S. National Water Model (NWM) produces streamflow forecasts for 2.7 million river reaches, generating roughly five terabytes of output daily. However, ongoing research-to-operations gaps prevent this forecasting capability from being fully usable—meaning researchers, water managers, and communities cannot easily access, understand, trust, and act on the model outputs. This paper examines advances in hydroinformatics coordinated through the Cooperative Institute for Research to Operations in Hydrology (CIROH) to systematically address these gaps. We organize the discussion around: (1) the Access Gap, where data formats and architectures optimized for model developers hinder end-user access; (2) the Trust Gap, where users lack the evaluation and correction tools needed to confidently apply model outputs; (3) the Reproducibility Gap, where complex software environments make sharing and verification difficult; and (4) the Expertise Gap, where data analysis codes and decision support tools require substantial expertise to develop and use. We highlight, review, and discuss recent advancements in specific tools, platforms, and methods to close these gaps. We also explore how artificial intelligence (AI), from physics-informed machine learning to large language model (LLM)-based multi-agent systems, is transforming hydroinformatics and reshaping research-to-operations in hydrology.</p>
+    </section>
+
+    <section class="card" id="summary">
+      <h2>What this paper is about</h2>
+      <p class="draft-note">Draft summary, not yet reviewed by the author.</p>
+      <p>NOAA&#x27;s National Water Model (NWM) forecasts streamflow for 2.7 million river reaches across the United States and produces about five terabytes of output every day. Much of that information never reaches the people it was built for. This review asks why, and describes what the hydroinformatics community is doing about it.</p>
+      <p>The paper treats the research-to-operations problem as four separate gaps. The Access Gap is about data: NWM output is stored in formats that suit model developers, so getting a forecast time series for one river is harder than it should be. The Trust Gap is about evaluation and bias correction, because a water manager needs to know how good a forecast is before acting on it. The Reproducibility Gap comes from modeling software that is hard to install, share and verify. The Expertise Gap is the programming skill needed to write analysis code and build decision support tools.</p>
+      <p>For each gap, the authors review tools and platforms developed through the Cooperative Institute for Research to Operations in Hydrology (CIROH). These include cloud data services and APIs, model evaluation and bias correction tools, NextGen In A Box, HydroShare, Tethys Platform and CIROH Hub. A final section looks at how artificial intelligence, from physics-informed machine learning to large language model agents, is changing this work.</p>
+      <p>The paper is a starting point for researchers who want to use National Water Model data, for developers building water applications, and for agencies deciding which open tools to adopt.</p>
+    </section>
+
+    <section class="card" id="key-points">
+      <h2>Key points</h2>
+      <ul>
+        <li>The research-to-operations gap in NOAA water prediction is four gaps: access, trust, reproducibility and expertise.</li>
+        <li>No single tool closes them. The review maps each gap to open-source tools built across CIROH&#x27;s partner institutions.</li>
+        <li>Shared standards and FAIR data practices let these tools work together as one system.</li>
+        <li>The APIs, libraries and hosting services built for human developers are also what AI coding tools and agents need.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <figure>
+        <a href="figure-1.png"><img src="figure-1.png" alt="Line drawing of a bridge over a river. A building labeled Hydrologic Research stands on the left bank and one labeled Operational Water Management on the right. The bridge deck is broken at four points labeled Access Gap, Trust Gap, Reproducibility Gap and Expertise Gap. An arrow below reads: Hydroinformatics bridging needed." width="2170" height="725" loading="lazy"></a>
+        <figcaption><b>Figure 1.</b> Bridging hydrologic research and operational water management. Four persistent gaps, Access, Trust, Reproducibility, and Expertise, hinder the translation of model predictions into actionable intelligence. While these gaps present challenges, they are not impassable. This paper reviews how the CIROH community is systematically shrinking each gap, making the bridge even more readily traversable.
+          <span class="credit">Figure 1 from Ames et al. (2026), CC BY-NC-ND 4.0. Reproduced unmodified.</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="card" id="cite">
+      <h2>How to cite</h2>
+      <p class="reference">Ames, D. P., Cohen, S., Clemins, P. J., Demir, I., Halgren, J., Horsburgh, J. S., Nelson, E. J., Patel, A., Read, J. S., Swain, N., &amp; Tarboton, D. G. (2026). Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics. <i>Journal of the American Water Resources Association</i>, <i>62(6)</i>, e70161. <a href="https://doi.org/10.1111/1752-1688.70161">https://doi.org/10.1111/1752-1688.70161</a></p>
+      <pre id="bibtex">@article{ames2026bridging,
+  author  = {Ames, Daniel P. and Cohen, Sagy and Clemins, Patrick J. and Demir, Ibrahim and Halgren, James and Horsburgh, Jeffery S. and Nelson, E. James and Patel, Arpita and Read, Jordan S. and Swain, Nathan and Tarboton, David G.},
+  title   = {{Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics}},
+  journal = {Journal of the American Water Resources Association},
+  year    = {2026},
+  volume  = {62},
+  number  = {6},
+  pages   = {e70161},
+  doi     = {10.1111/1752-1688.70161},
+  url     = {https://doi.org/10.1111/1752-1688.70161}
+}</pre>
+      <button class="btn small" type="button" data-copy="bibtex">Copy BibTeX</button>
+    </section>
+
+    <section class="card" id="related">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="/publications/hydrologic-models-as-streamflow-proxies/">When river data are not available: The advent of high-resolution, large-scale hydrologic models as proxies for streamflow observations</a> (Environmental Modelling &amp; Software, 2027)</li>
+        <li><a href="/publications/mapping-water-gis-in-hydrology/">Mapping Water: A Brief History of GIS in Hydrology and a Path Toward AI-Native Modeling</a> (Water, 2026)</li>
+        <li><a href="/publications/remote-sensing-of-water/">Remote Sensing of Water: The Observation-to-Inference Arc Across Six Decades and Toward an AI-Native Future</a> (Remote Sensing, 2026)</li>
+        <li><a href="/publications/">All publications</a></li>
+      </ul>
+    </section>
+
+    <p class="licence">This article is open access under the <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> licence. You may share the unmodified article for non-commercial purposes, with attribution.</p>
+  </article>
+  </main>
+  <footer><a href="/">Dan Ames</a> &middot; <a href="/publications/">Publications</a></footer>
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var text = document.getElementById(button.getAttribute('data-copy')).textContent;
+    var label = button.textContent;
+    navigator.clipboard.writeText(text).then(function () {
+      button.textContent = 'Copied';
+      setTimeout(function () { button.textContent = label; }, 1500);
+    });
+  });
+});
+</script>
+</body>
+</html>

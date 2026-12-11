@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>$title</title>
+<meta name="description" content="$description">
+<meta name="author" content="Daniel P. Ames">
+<link rel="canonical" href="$url">
+<link rel="icon" href="/favicon.ico">
+<!-- Social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dan Ames">
+<meta property="og:title" content="$title">
+<meta property="og:description" content="$description">
+<meta property="og:url" content="$url">
+<meta property="og:image" content="$og_image">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="$title">
+<meta name="twitter:description" content="$description">
+<meta name="twitter:image" content="$og_image">
+<script type="application/ld+json">
+$json_ld
+</script>
+<link rel="stylesheet" href="/publications/style.css">
+</head>
+<body>
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Dan Ames</a> &rsaquo; Publications</nav>
+  <main>
+    <header class="card">
+      <h1>Publications</h1>
+      <p>$intro</p>
+    </header>
+
+    <ul class="pub-list">
+$items
+    </ul>
+
+    <section class="card" id="complete-record">
+      <h2>Complete publication record</h2>
+      <p>This page lists selected recent papers. For the full list, see:</p>
+      <ul>
+        <li><a href="$scholar_url">Google Scholar profile</a></li>
+        <li><a href="$orcid_url">ORCID record</a></li>
+        <li><a href="$researchgate_url">ResearchGate profile</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><a href="/">Dan Ames</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>$title</title>
+<meta name="description" content="$description">
+<meta name="author" content="Daniel P. Ames">
+<link rel="canonical" href="$url">
+<link rel="icon" href="/favicon.ico">
+<!-- Google Scholar (Highwire Press) tags -->
+$scholar_tags
+<!-- Social preview -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dan Ames">
+<meta property="og:title" content="$og_title">
+<meta property="og:description" content="$description">
+<meta property="og:url" content="$url">
+<meta property="og:image" content="$og_image">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="$og_image_alt">
+<meta property="article:published_time" content="$date_published">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="$og_title">
+<meta name="twitter:description" content="$description">
+<meta name="twitter:image" content="$og_image">
+<script type="application/ld+json">
+$json_ld
+</script>
+<link rel="stylesheet" href="/publications/style.css">
+</head>
+<body>
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Dan Ames</a> &rsaquo; <a href="/publications/">Publications</a></nav>
+  <main>
+  <article>
+    <header class="card">
+      <h1 class="citation_title">$h1</h1>
+      <p class="authors citation_author">$authors</p>
+      <p class="journal">$journal_line</p>
+      <p class="published">$published_line &middot; <a href="$doi_url">https://doi.org/$doi</a></p>
+      <div class="buttons">
+        $buttons
+      </div>
+    </header>
+
+    <section class="card" id="abstract">
+      <h2>Abstract</h2>
+$abstract
+    </section>
+
+    <section class="card" id="summary">
+      <h2>What this paper is about</h2>
+$draft_note$summary
+    </section>
+
+    <section class="card" id="key-points">
+      <h2>Key points</h2>
+      <ul>
+$key_points
+      </ul>
+    </section>
+
+$figure
+    <section class="card" id="cite">
+      <h2>How to cite</h2>
+      <p class="reference">$reference</p>
+      <pre id="bibtex">$bibtex</pre>
+      <button class="btn small" type="button" data-copy="bibtex">Copy BibTeX</button>
+    </section>
+
+    <section class="card" id="related">
+      <h2>Related</h2>
+      <ul>
+$related
+      </ul>
+    </section>
+
+    <p class="licence">$licence</p>
+  </article>
+  </main>
+  <footer><a href="/">Dan Ames</a> &middot; <a href="/publications/">Publications</a></footer>
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var text = document.getElementById(button.getAttribute('data-copy')).textContent;
+    var label = button.textContent;
+    navigator.clipboard.writeText(text).then(function () {
+      button.textContent = 'Copied';
+      setTimeout(function () { button.textContent = label; }, 1500);
+    });
+  });
+});
+</script>
+</body>
+</html>

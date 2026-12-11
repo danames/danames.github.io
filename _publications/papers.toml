@@ -1,0 +1,383 @@
+# Data for the publications pages on danames.com.
+# Edit this file, then run:  python3 _publications/build.py
+# See _publications/README.md for how to add a paper.
+
+[site]
+base_url = "https://danames.com"
+author_name = "Daniel P. Ames"
+author_short = "Dan Ames"
+author_orcid = "https://orcid.org/0000-0003-2606-2579"
+scholar_url = "https://scholar.google.com/citations?user=S0GUCeUAAAAJ"
+researchgate_url = "https://www.researchgate.net/profile/Daniel-Ames-3"
+index_title = "Publications | Dan Ames"
+index_description = "Open-access papers by Dan Ames (BYU) on hydroinformatics, the National Water Model, GIS in hydrology, remote sensing of water, and water data."
+index_intro = """
+Dan Ames is a professor of civil engineering at Brigham Young University. His research is in \
+hydroinformatics: the software, data systems and models used to study and manage water. Recent \
+papers cover the NOAA National Water Model and GEOGLOWS streamflow forecasts, GIS in hydrology, \
+remote sensing of water, open water data, and artificial intelligence in hydrology. The papers \
+below are open access. Each has its own page with a plain-language summary, the abstract and a \
+link to the full text.
+"""
+index_image = "/images/danames_small.jpg"
+
+# Pages that are not generated here but belong in sitemap.xml.
+# Update lastmod by hand when one of them changes.
+[[sitemap_extra]]
+url = "https://danames.com/"
+lastmod = "2026-12-11"
+
+[[sitemap_extra]]
+url = "https://danames.com/ames-presentations/"
+lastmod = "2026-12-04"
+
+
+# ---------------------------------------------------------------------------
+# Paper A
+# ---------------------------------------------------------------------------
+# NOTE: the publisher's PDF could not be downloaded when this entry was written (Wiley
+# blocks automated downloads). The title, authors, dates and abstract come from Crossref.
+# The summary, key points, keywords, figure and figure caption come from the accepted
+# manuscript (v14, September 2026). Check them against the published article, then drop
+# the published PDF into publications/research-to-operations-noaa-water-prediction/
+# under the name given in `pdf` below and rebuild.
+[[paper]]
+slug = "research-to-operations-noaa-water-prediction"
+title = "Bridging the Research-to-Operations Gaps in NOAA Water Prediction Through Advances in Hydroinformatics"
+short_title = "Research-to-Operations Gaps in NOAA Water Prediction"
+journal = "Journal of the American Water Resources Association"
+journal_meta = "JAWRA Journal of the American Water Resources Association"
+issn = ["1093-474X", "1752-1688"]
+publisher = "Wiley"
+volume = "62"
+issue = "6"
+article_number = "e70161"
+year = 2026
+date_published = "2026-11-13"
+doi = "10.1111/1752-1688.70161"
+license_name = "CC BY-NC-ND 4.0"
+license_url = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_note = "You may share the unmodified article for non-commercial purposes, with attribution."
+pdf = "ames-2026-research-to-operations-noaa-water-prediction.pdf"
+bibkey = "ames2026bridging"
+keywords = ["hydroinformatics", "National Water Model", "CIROH", "cyberinfrastructure", "machine learning"]
+related = ["hydrologic-models-as-streamflow-proxies", "mapping-water-gis-in-hydrology", "remote-sensing-of-water"]
+
+description = "A review of how CIROH hydroinformatics tools close four research-to-operations gaps in NOAA's National Water Model: access, trust, reproducibility, expertise."
+blurb = "Reviews the tools the CIROH community has built to close four gaps (access, trust, reproducibility and expertise) between National Water Model forecasts and the people who need them."
+
+# DRAFT summary. Set summary_approved = true once Dan has edited and approved it.
+summary_approved = false
+summary = """
+NOAA's National Water Model (NWM) forecasts streamflow for 2.7 million river reaches across the \
+United States and produces about five terabytes of output every day. Much of that information \
+never reaches the people it was built for. This review asks why, and describes what the \
+hydroinformatics community is doing about it.
+
+The paper treats the research-to-operations problem as four separate gaps. The Access Gap is about \
+data: NWM output is stored in formats that suit model developers, so getting a forecast time \
+series for one river is harder than it should be. The Trust Gap is about evaluation and bias \
+correction, because a water manager needs to know how good a forecast is before acting on it. The \
+Reproducibility Gap comes from modeling software that is hard to install, share and verify. The \
+Expertise Gap is the programming skill needed to write analysis code and build decision support \
+tools.
+
+For each gap, the authors review tools and platforms developed through the Cooperative Institute \
+for Research to Operations in Hydrology (CIROH). These include cloud data services and APIs, model \
+evaluation and bias correction tools, NextGen In A Box, HydroShare, Tethys Platform and CIROH Hub. \
+A final section looks at how artificial intelligence, from physics-informed machine learning to \
+large language model agents, is changing this work.
+
+The paper is a starting point for researchers who want to use National Water Model data, for \
+developers building water applications, and for agencies deciding which open tools to adopt.
+"""
+key_points = [
+  "The research-to-operations gap in NOAA water prediction is four gaps: access, trust, reproducibility and expertise.",
+  "No single tool closes them. The review maps each gap to open-source tools built across CIROH's partner institutions.",
+  "Shared standards and FAIR data practices let these tools work together as one system.",
+  "The APIs, libraries and hosting services built for human developers are also what AI coding tools and agents need.",
+]
+abstract = '''The U.S. National Water Model (NWM) produces streamflow forecasts for 2.7 million river reaches, generating roughly five terabytes of output daily. However, ongoing research-to-operations gaps prevent this forecasting capability from being fully usable—meaning researchers, water managers, and communities cannot easily access, understand, trust, and act on the model outputs. This paper examines advances in hydroinformatics coordinated through the Cooperative Institute for Research to Operations in Hydrology (CIROH) to systematically address these gaps. We organize the discussion around: (1) the Access Gap, where data formats and architectures optimized for model developers hinder end-user access; (2) the Trust Gap, where users lack the evaluation and correction tools needed to confidently apply model outputs; (3) the Reproducibility Gap, where complex software environments make sharing and verification difficult; and (4) the Expertise Gap, where data analysis codes and decision support tools require substantial expertise to develop and use. We highlight, review, and discuss recent advancements in specific tools, platforms, and methods to close these gaps. We also explore how artificial intelligence (AI), from physics-informed machine learning to large language model (LLM)-based multi-agent systems, is transforming hydroinformatics and reshaping research-to-operations in hydrology.'''
+
+[paper.figure]
+file = "figure-1.png"
+number = 1
+caption = "Bridging hydrologic research and operational water management. Four persistent gaps, Access, Trust, Reproducibility, and Expertise, hinder the translation of model predictions into actionable intelligence. While these gaps present challenges, they are not impassable. This paper reviews how the CIROH community is systematically shrinking each gap, making the bridge even more readily traversable."
+alt = "Line drawing of a bridge over a river. A building labeled Hydrologic Research stands on the left bank and one labeled Operational Water Management on the right. The bridge deck is broken at four points labeled Access Gap, Trust Gap, Reproducibility Gap and Expertise Gap. An arrow below reads: Hydroinformatics bridging needed."
+credit = "Figure 1 from Ames et al. (2026), CC BY-NC-ND 4.0. Reproduced unmodified."
+
+[[paper.author]]
+given = "Daniel P."
+family = "Ames"
+orcid = "https://orcid.org/0000-0003-2606-2579"
+is_site_owner = true
+[[paper.author]]
+given = "Sagy"
+family = "Cohen"
+orcid = "https://orcid.org/0000-0002-3354-2864"
+[[paper.author]]
+given = "Patrick J."
+family = "Clemins"
+orcid = "https://orcid.org/0000-0002-7930-3025"
+[[paper.author]]
+given = "Ibrahim"
+family = "Demir"
+orcid = "https://orcid.org/0000-0002-0461-1242"
+[[paper.author]]
+given = "James"
+family = "Halgren"
+orcid = "https://orcid.org/0009-0005-1884-1638"
+[[paper.author]]
+given = "Jeffery S."
+family = "Horsburgh"
+orcid = "https://orcid.org/0000-0002-0768-3196"
+[[paper.author]]
+given = "E. James"
+family = "Nelson"
+orcid = "https://orcid.org/0000-0003-2828-6357"
+[[paper.author]]
+given = "Arpita"
+family = "Patel"
+orcid = "https://orcid.org/0000-0003-1483-1078"
+[[paper.author]]
+given = "Jordan S."
+family = "Read"
+[[paper.author]]
+given = "Nathan"
+family = "Swain"
+orcid = "https://orcid.org/0000-0002-4741-3828"
+[[paper.author]]
+given = "David G."
+family = "Tarboton"
+orcid = "https://orcid.org/0000-0002-1998-3479"
+
+
+# ---------------------------------------------------------------------------
+# Paper B
+# ---------------------------------------------------------------------------
+[[paper]]
+slug = "hydrologic-models-as-streamflow-proxies"
+title = "When river data are not available: The advent of high-resolution, large-scale hydrologic models as proxies for streamflow observations"
+short_title = "Large-Scale Hydrologic Models as Streamflow Proxies"
+journal = "Environmental Modelling & Software"
+issn = ["1364-8152"]
+publisher = "Elsevier"
+volume = "207"
+article_number = "107191"
+# The journal assigns this article to volume 207, dated January 2027, and cites it as
+# "Environmental Modelling and Software 207 (2027) 107191". It was published online on
+# 5 October 2026. `year` is the year used in the reference and BibTeX; `date_published`
+# is the online date (used for sorting and structured data).
+year = 2027
+date_published = "2026-10-05"
+citation_date = "2027"
+online_date = "2026-10-05"
+date_note = "volume dated January 2027; available online 5 October 2026"
+doi = "10.1016/j.envsoft.2026.107191"
+license_name = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+copyright = "© 2026 The Author. Published by Elsevier Ltd."
+pdf = "ames-2026-hydrologic-models-as-streamflow-proxies.pdf"
+bibkey = "ames2027river"
+keywords = ["Large-scale hydrologic models", "National Water Model", "GEOGLOWS", "River forecasting"]
+related = ["research-to-operations-noaa-water-prediction", "mapping-water-gis-in-hydrology", "remote-sensing-of-water"]
+
+description = "When can a hydrologic model stand in for a stream gage? An overview comparing the US National Water Model and GEOGLOWS for streamflow in ungaged rivers."
+blurb = "Compares the US National Water Model and the global GEOGLOWS River Forecast System, and sets out when model output can stand in for streamflow observations on ungaged rivers."
+
+# DRAFT summary. Set summary_approved = true once Dan has edited and approved it.
+summary_approved = false
+summary = """
+Stream gages measure only a small fraction of the world's rivers. Even in the United States, \
+roughly 8,000 USGS gages cover a small share of the country's 2.7 million river reaches, and in \
+many countries gage networks are sparse or missing. This paper asks when the output of a \
+large-scale hydrologic model can reasonably stand in for a streamflow observation that does not \
+exist.
+
+It compares two leading operational systems: the US National Water Model (NWM) and the global \
+GEOGLOWS River Forecast System. The paper explains how each one works, covering the weather \
+forcing, the land surface models (Noah-MP and HTESSEL) and the river routing (Muskingum-Cunge and \
+RAPID). It then reviews what evaluation studies say about their errors. Both models carry \
+systematic biases that vary by region and by type of basin, which is why bias correction methods \
+such as monthly flow duration curve quantile mapping (MFDC-QM) matter.
+
+The argument is deliberately narrow. Where a gage exists, the gage is still the reference. Where \
+there is none, the real choice is between a model and nothing, and the model is useful if it is \
+bias corrected, comes with an honest statement of uncertainty, and is delivered through tools \
+people can use. Case studies from the United States, the Dominican Republic, Costa Rica and Nepal \
+show how agencies already use these forecasts for flood mapping, flood early warning and reservoir \
+operations.
+
+The paper is written as an introductory overview for engineers, water managers and students who \
+need streamflow estimates for ungaged basins.
+"""
+key_points = [
+  "The National Water Model (2.7 million US river reaches) and GEOGLOWS (about 7 million reaches worldwide) both publish streamflow on vector river networks with open access to every reach.",
+  "A model does not replace a gage. Where a gage exists it remains the reference; where none exists the model is the best available estimate.",
+  "Raw model output is biased. Bias correction, uncertainty framed by ensembles and long retrospective simulations, and usable delivery tools are what make it fit for decisions.",
+  "Operational examples include flood inundation mapping in the United States, dam releases ahead of Hurricane Fiona in the Dominican Republic, and community flood early warning in Nepal.",
+]
+abstract = '''Demand for hydrologic intelligence increasingly outpaces traditional stream gage networks. Large-scale hydrologic models (LSHMs) address this gap by generating continuous streamflow estimates across millions of ungaged river reaches. This paper compares two leading operational systems: the US National Water Model (NWM) and the GEOGLOWS River Forecast System (RFS). I present their theoretical foundations—land-surface models, routing physics, and meteorological forcing architectures—alongside systematic biases and correction methods. While physical gages remain the benchmark where present, actionable ungaged modeling relies on effective bias correction, uncertainty framing, and delivery infrastructure. Finally, the paper highlights software infrastructure democratizing data access, presents operational case studies from the United States, Dominican Republic, Costa Rica, and Nepal, and outlines future directions including machine learning via NOAA's NextGen framework and modular, cloud-native systems.'''
+
+[paper.figure]
+file = "figure-1.jpg"
+number = 1
+caption = "The large-scale hydrologic modeling chain, from meteorological forcing to decision support, shows how the NWM and GEOGLOWS instantiate each stage. Section numbers indicate where each stage is treated in the text. Uncertainty enters at every stage and accumulates downstream, while the format and latency of the final data products determine whether the output can be used in practice."
+alt = "Flow diagram with seven stages in a row: meteorological forcing, land surface model, runoff to channel network, river routing, bias correction and evaluation, data infrastructure, and decision support. Two rows beneath show how the National Water Model (continental, 2.7 million reaches) and GEOGLOWS (global, about 7 million reaches) implement each stage, for example Noah-MP versus HTESSEL and Muskingum-Cunge versus RAPID."
+credit = "Figure 1 from Ames (2027), CC BY 4.0."
+
+[[paper.author]]
+given = "Daniel P."
+family = "Ames"
+orcid = "https://orcid.org/0000-0003-2606-2579"
+is_site_owner = true
+
+
+# ---------------------------------------------------------------------------
+# Paper C
+# ---------------------------------------------------------------------------
+[[paper]]
+slug = "remote-sensing-of-water"
+title = "Remote Sensing of Water: The Observation-to-Inference Arc Across Six Decades and Toward an AI-Native Future"
+short_title = "Remote Sensing of Water: Observation-to-Inference Arc"
+journal = "Remote Sensing"
+issn = ["2072-4292"]
+publisher = "MDPI"
+volume = "18"
+issue = "8"
+article_number = "1127"
+year = 2026
+date_published = "2026-04-10"
+doi = "10.3390/rs18081127"
+license_name = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+copyright = "© 2026 by the author. Licensee MDPI, Basel, Switzerland."
+pdf = "ames-2026-remote-sensing-of-water.pdf"
+bibkey = "ames2026remote"
+keywords = ["remote sensing", "water resource management", "hydrology", "artificial intelligence", "deep learning", "data fusion"]
+related = ["mapping-water-gis-in-hydrology", "hydrologic-models-as-streamflow-proxies", "research-to-operations-noaa-water-prediction"]
+
+description = "A review of 60 years of satellite remote sensing of water, from early weather imagery to deep learning, with a four-level outlook for AI in hydrology."
+blurb = "Traces sixty years of satellite remote sensing of water through four eras, from hand-interpreted imagery to deep learning, and outlines four levels of AI in satellite hydrology."
+
+# DRAFT summary. Set summary_approved = true once Dan has edited and approved it.
+summary_approved = false
+summary = """
+Satellites have observed the water cycle since TIROS-1 in 1960, but for a long time those \
+observations had little connection to hydrologic prediction. This review follows how that changed. \
+It organizes sixty years of history around one idea, the observation-to-inference arc: the \
+shrinking distance between what a satellite measures and what a hydrologist concludes from it.
+
+The paper divides the history into four eras. From 1960 to 1985, satellite images were interpreted \
+by hand and stayed separate from operational hydrology. From 1985 to 2000, calibrated retrieval \
+algorithms turned satellite signals into data products, such as precipitation and \
+evapotranspiration estimates, that were passed to hydrologic models. From 2000 to 2015, missions \
+including MODIS, GRACE, GPM, SMAP and Sentinel, together with data assimilation and cloud \
+platforms such as Google Earth Engine, tied observations and models together. Since 2015, deep \
+learning has begun to predict hydrologic variables more directly from satellite data. Examples \
+throughout cover precipitation, evapotranspiration, soil moisture, snow, surface water and \
+groundwater.
+
+The paper then sets out four levels for artificial intelligence in remote sensing of water, from \
+AI that assists existing workflows to autonomous Earth observation systems, and it is clear that \
+the upper levels are still research goals. It also covers what remains unsolved, including mission \
+continuity, calibration, unequal access to data, and the step from satellite information to water \
+management decisions.
+
+It is written for hydrologists, water managers and students who want an overview of satellite \
+hydrology without reading a separate review for each variable.
+"""
+key_points = [
+  "Sixty years of satellite hydrology follow one pattern: observation and hydrologic inference have become steadily more tightly coupled.",
+  "Four eras mark the change: disconnected imagery (1960 to 1985), one-way retrieval pipelines (1985 to 2000), assimilative coupling of satellites and models (2000 to 2015), and deep learning that merges observation with inference (2015 to present).",
+  "Combining data from multiple sensors and sources helped at every stage.",
+  "A four-level AI outlook runs from AI-assisted interpretation to autonomous Earth observation intelligence, and is presented as a research trajectory, not a settled outcome.",
+]
+abstract = '''Over six decades, satellite remote sensing of water resources has evolved from manual interpretation of weather photographs to AI systems that learn hydrologic predictions directly from satellite imagery. This review traces that evolution through the observation-to-inference arc—a framework for the progressively tightening coupling between what satellites observe and what hydrologists infer. Using illustrative applications in precipitation, evapotranspiration, soil moisture, snow, surface water, and groundwater, we show how early observations (1960–1985) remained disconnected from operational hydrology; how calibrated retrieval algorithms (1985–2000) established a one-way pipeline from satellites to models; how operational infrastructure (2000–2015), anchored by MODIS, GRACE, GPM, and Sentinel, achieved assimilative coupling through computational feedback between models and observations; and how deep learning (2015–present) is beginning to collapse this pipeline. Multi-source data fusion has been a recurring enabler at each stage. We articulate a four-level AI vision and research trajectory, from AI-assisted interpretation through AI-native retrieval and AI-driven inference to autonomous Earth observation intelligence. Persistent challenges in mission continuity, calibration, equity of access, and translating satellite-derived information into operational water management decisions provide essential context for evaluating both the promise and limits of this trajectory.'''
+
+[paper.figure]
+file = "figure-1.jpg"
+number = 1
+caption = "Graphical overview of the observation-to-inference arc across four eras of satellite remote sensing for water resources. Blue elements represent satellite observation and orange elements represent hydrologic inference; arrows indicate the direction of information flow between them. Era 1 (1960–1985): satellites produce disconnected imagery with no link to hydrologic models; the “......” indicates that no meaningful hydrologic inference was derived from these early observations. Era 2 (1985–2000): calibrated retrieval algorithms create data products that flow one-way into separate models. Era 3 (2000–2015): assimilative coupling establishes a feedback loop (bidirectional arrows) between satellite observations and hydrologic models. Era 4 (2015–present): AI systems merge observation and inference, embedding hydrologic predictions directly within the satellite view."
+alt = "Four panels showing the same mountain river landscape. Era 1, Disconnected (1960 to 1985): a grainy black-and-white satellite image with a question mark between observation and inference. Era 2, One-Way Pipeline (1985 to 2000): satellite data products such as NDVI passed down to a model. Era 3, Assimilative Coupling (2000 to 2015): arrows in both directions between the satellite and a model, with values such as soil moisture and rain rate on the landscape. Era 4, Merged Intelligence (2015 to present): an AI chip beside the satellite, with streamflow and flood risk predictions drawn directly on the scene."
+credit = "Figure 1 from Ames (2026), CC BY 4.0."
+
+[[paper.author]]
+given = "Daniel P."
+family = "Ames"
+orcid = "https://orcid.org/0000-0003-2606-2579"
+is_site_owner = true
+
+
+# ---------------------------------------------------------------------------
+# Paper D
+# ---------------------------------------------------------------------------
+[[paper]]
+slug = "mapping-water-gis-in-hydrology"
+title = "Mapping Water: A Brief History of GIS in Hydrology and a Path Toward AI-Native Modeling"
+short_title = "Mapping Water: A Brief History of GIS in Hydrology"
+journal = "Water"
+issn = ["2073-4441"]
+publisher = "MDPI"
+volume = "18"
+issue = "7"
+article_number = "796"
+year = 2026
+date_published = "2026-03-27"
+doi = "10.3390/w18070796"
+license_name = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+copyright = "© 2026 by the author. Licensee MDPI, Basel, Switzerland."
+pdf = "ames-2026-mapping-water-gis-in-hydrology.pdf"
+bibkey = "ames2026mapping"
+keywords = ["GIS", "hydrology", "water resources", "watershed modeling", "artificial intelligence"]
+related = ["remote-sensing-of-water", "hydrologic-models-as-streamflow-proxies", "research-to-operations-noaa-water-prediction"]
+
+description = "A review of 70 years of GIS in hydrology, from terrain analysis and watershed models to the National Water Model, with a four-level outlook for AI."
+blurb = "Follows seventy years of GIS in hydrology, from digital terrain analysis and watershed models to the National Water Model, and proposes four levels of AI in spatial hydrology."
+
+# DRAFT summary. Set summary_approved = true once Dan has edited and approved it.
+summary_approved = false
+summary = """
+Geographic information systems (GIS) and hydrologic models began as separate tools. This review \
+traces how they came together over about seventy years, from manual catchment delineation to river \
+forecasting systems in which the GIS features are the model.
+
+The history is organized into four eras. From 1950 to 1985, the governing equations of hydrology \
+were formalized and digital elevation models made automated watershed delineation possible. From \
+1985 to 2000, GIS was used to prepare inputs for standalone watershed models such as SWAT and \
+HSPF. From 2000 to 2015, open-source GIS, LiDAR terrain data, NHDPlus, and data systems such as \
+CUAHSI HIS, HydroShare and Tethys Platform built a continental data infrastructure. Since 2015, \
+the National Water Model and GEOGLOWS have used GIS river networks directly as their computational \
+units, while machine learning and cloud computing have changed how spatial water data are \
+processed.
+
+Looking ahead, the paper proposes four levels of artificial intelligence in spatial hydrology: AI \
+as a copilot for GIS software, AI that writes hydrologic model code inside a GIS, AI that builds \
+cloud-native models without a desktop GIS, and AI that reasons directly over geospatial data. It \
+also discusses the limits of AI in hydrology, data governance, and use in the Global South.
+
+The review is useful for students learning GIS in water resources, for instructors who teach it, \
+and for practitioners who want to understand where watershed modeling tools came from and where \
+they are heading.
+"""
+key_points = [
+  "GIS and hydrologic models moved from separate domains to systems in which GIS features and model elements are the same thing.",
+  "Open-source tools (TauDEM, GRASS, QGIS, MapWindow) and open datasets (NHDPlus, HydroSHEDS) made terrain analysis and continental-scale modeling widely available.",
+  "The National Water Model and GEOGLOWS show the convergence: river reaches in a GIS dataset are the model's computational elements.",
+  "A four-level AI outlook ends with AI that reasons over spatial water data without a traditional GIS or simulation model in between.",
+]
+abstract = '''The integration of Geographic Information Systems (GISs) with hydrologic science has evolved over seven decades from manual catchment delineation and output visualization to AI-native spatial water intelligence, reshaping how the water cycle is observed, modeled, and managed. This review explores that evolution, from the progressively tightening coupling between GIS software and hydrologic models to an AI-assisted future in which the line between these two fields blurs and eventually dissolves completely. The evolution of GISs in hydrology is traced through four eras, stratified as: (1) the formalization of governing equations and digital terrain representations (1950–1985); (2) the initial GIS–model coupling era and the rise in watershed simulation (1985–2000); (3) open source and the start of the open data deluge (2000–2015); and (4) machine learning and cloud-native computing (2015–present). A four-level vision for the role of artificial intelligence in the next generation of spatial hydrology is then articulated, from AI-assisted GIS operation to spatially aware AI water intelligence that reasons directly over geospatial data without requiring a traditional GIS or simulation software as an intermediary. Broader limitations and challenges are also discussed.'''
+
+[paper.figure]
+file = "figure-1.png"
+number = 1
+caption = "The coupling arc: progressive integration of GIS and hydrologic modeling across four eras. In Era 1, GISs and hydrologic models existed as separate domains. Era 2 introduced a decoupled pipeline in which GIS preprocessed inputs for standalone Fortran models. By Era 3, GIS features and model computational elements converged. Era 4 envisioned AI agent reasoning directly over spatially organized data, dissolving the software boundary entirely."
+alt = "Diagram with four columns along an arrow labeled Increasing integration. Era 1 (1950 to 1985): a GIS icon and a model icon drawn apart, labeled Separate domains. Era 2 (1985 to 2000): GIS and a Fortran model exchanging files and output. Era 3 (2000 to 2015): the GIS and model icons overlapping, labeled GIS features are model elements. Era 4 (2015 to present): a single box labeled AI containing both, labeled AI reasons over spatial data."
+credit = "Figure 1 from Ames (2026), CC BY 4.0."
+
+[[paper.author]]
+given = "Daniel P."
+family = "Ames"
+orcid = "https://orcid.org/0000-0003-2606-2579"
+is_site_owner = true
